@@ -1,0 +1,8 @@
+/home/rawan/ros2_workspace
+├── config
+│   └── setup_notes.TxT
+├── logs
+├── README.md
+└── src
+
+4 directories, 2 files
